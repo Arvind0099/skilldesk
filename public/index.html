@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkillDesk — SSC Typing, DEST &amp; Steno Skill Test Practice</title>
+<meta name="description" content="Free SSC skill test preparation: exam-like CGL/CHSL DEST and typing mocks, SSC-style full/half mistake evaluation, stenography dictation, drills and progress analytics.">
+<meta name="theme-color" content="#1c3f9e">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<script src="/js/boot.js"></script>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="app">
+  <aside class="side" id="side" aria-label="Main navigation">
+    <a class="brand" href="#/" aria-label="SkillDesk home">
+      <span class="brand-mark" aria-hidden="true">⌨</span>
+      <span><b>SkillDesk</b><small>SSC skill test prep</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-nav="home"><span aria-hidden="true">▦</span>Dashboard</a>
+      <a href="#/test" data-nav="test"><span aria-hidden="true">⏱</span>Mock test</a>
+      <a href="#/steno" data-nav="steno"><span aria-hidden="true">🎧</span>Stenography</a>
+      <a href="#/drills" data-nav="drills"><span aria-hidden="true">◎</span>Drills</a>
+      <a href="#/daily" data-nav="daily"><span aria-hidden="true">★</span>Daily challenge</a>
+      <a href="#/stats" data-nav="stats"><span aria-hidden="true">📈</span>Analytics</a>
+      <a href="#/rules" data-nav="rules"><span aria-hidden="true">§</span>Rules &amp; tips</a>
+      <a href="#/settings" data-nav="settings"><span aria-hidden="true">⚙</span>Settings</a>
+    </nav>
+    <p class="side-note">Independent practice tool. Not affiliated with the Staff Selection Commission. Always confirm rules in your exam notice.</p>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="iconbtn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="side" aria-expanded="false">☰</button>
+      <h1 id="pageTitle">Dashboard</h1>
+      <div class="top-tools">
+        <span class="chip" id="streakChip" title="Practice streak (days)">🔥 0</span>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle dark mode">◐</button>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<dialog id="modal" class="modal"></dialog>
+<noscript><p class="noscript">SkillDesk needs JavaScript to run typing tests.</p></noscript>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

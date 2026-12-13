@@ -1,0 +1,10 @@
+{
+  "name": "SkillDesk — SSC Skill Test Prep",
+  "short_name": "SkillDesk",
+  "description": "Practise SSC typing, DEST and stenography skill tests with exam-like scoring.",
+  "start_url": "/#/",
+  "display": "standalone",
+  "background_color": "#f3f5fa",
+  "theme_color": "#1c3f9e",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
